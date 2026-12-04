@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sun Dispatch: loads, carriers and brokers</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#loads"><img src="/favicon.svg" alt="" width="28" height="28"> Sun Dispatch</a>
+    <nav id="nav" aria-label="Main">
+      <a href="#loads" data-tab="loads">Find loads</a>
+      <a href="#post" data-tab="post">Post a load</a>
+      <a href="#lookup" data-tab="lookup">Check authority</a>
+      <a href="#search" data-tab="search">Directory</a>
+      <a href="#leads" data-tab="leads">Leads</a>
+      <a href="#found" data-tab="found">Get found</a>
+    </nav>
+  </header>
+  <div id="banner" class="banner" hidden></div>
+  <main id="app" tabindex="-1"></main>
+  <footer class="footer">
+    <p>Carrier and broker data: FMCSA Company Census File (data.transportation.gov, dataset az4n-8mr2), a free public U.S. DOT dataset. <span id="census-meta"></span></p>
+    <p>Authority checks use USDOT and docket status from the census. They do not show insurance filings. Confirm on FMCSA SAFER before you tender freight.</p>
+    <p>Local preview build. Sun Marketing Enterprises LLC.</p>
+  </footer>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
