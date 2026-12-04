@@ -1,0 +1,15 @@
+{
+  "name": "sun-dispatch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Trucking dispatch v1 for Sun Marketing Enterprises LLC: carrier/broker lookup on the free FMCSA census file, direct load posting, driver load board, and lead lists.",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "fetch-data": "node --no-warnings scripts/fetch-census.js",
+    "fetch-sample": "node --no-warnings scripts/fetch-census.js --pages 1",
+    "build-db": "node --no-warnings scripts/build-db.js",
+    "start": "node --no-warnings src/server.js",
+    "test": "node --no-warnings --test test/*.test.js"
+  }
+}
