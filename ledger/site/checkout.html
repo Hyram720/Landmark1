@@ -119,7 +119,7 @@ Washington, D.C. 20580</div>
 <div class="btns"><button type="button" class="sec" id="back">Back</button><button type="button" id="next">Continue</button></div>
 </form>
 </main>
-<footer><p><strong>Ledger Credit</strong> (<a href="https://myledgercredit.com">myledgercredit.com</a>) is operated by Sun Marketing Enterprises LLC · 2435 Patton St, Camden, NJ 08104 · <a href="mailto:fred@myledgercredit.com">fred@myledgercredit.com</a> · (856) 655-7855</p>
+<footer><p><strong>Ledger Credit</strong> (<a href="https://myledgercredit.com">myledgercredit.com</a>) is operated by Sun Marketing Enterprises LLC · 2435 Patton St, Camden, NJ 08104 · <a href="mailto:fred@myledgercredit.com">fred@myledgercredit.com</a></p>
 <p><a href="/pricing">Pricing</a> · <a href="/terms">Terms of Service</a> · <a href="/refund-policy">Refund &amp; Cancellation Policy</a> · <a href="/privacy">Privacy Policy</a></p>
 <div class="cards" aria-label="Accepted cards (logo placeholders)"><span>VISA</span><span>Mastercard</span><span>AMEX</span><span>Discover</span></div>
 <p>We cannot and do not promise any particular result. You may dispute inaccurate information with the credit bureaus yourself at no cost.</p></footer>
@@ -161,7 +161,7 @@ Washington, D.C. 20580</div>
     fetch('/api/intake',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
       .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error);return j;});})
       .then(function(){document.getElementById('done').hidden=false;document.getElementById('back').disabled=true;btn.textContent='Request sent';})
-      .catch(function(x){btn.disabled=false;err.textContent=x.message==='Failed to fetch'||!x.message?'Could not reach the server. Please try again or call us.':x.message;});};
+      .catch(function(x){btn.disabled=false;err.textContent=x.message==='Failed to fetch'||!x.message?'Could not reach the server. Please try again or email fred@myledgercredit.com.':x.message;});};
   document.getElementById('back').onclick=function(){err.textContent='';if(i>0){i--;show();}};
   show();
 })();
