@@ -1457,6 +1457,7 @@ export function createApp({ dataDir, encryptionKey, clientAuthMethod: authMethod
   app.get('/partner', page('partner.html'));
   const SITE_PAGES = { '/pricing': 'pricing.html', '/refund-policy': 'refund-policy.html', '/terms': 'terms.html', '/privacy': 'privacy.html', '/checkout': 'checkout.html' };
   for (const [route, file] of Object.entries(SITE_PAGES)) app.get(route, page(path.join('site', file)));
+  app.get('/diy-credit-repair-guide', page(path.join('site', 'diy-credit-repair-guide.html')));
   app.use('/site-images', express.static(path.join(ledgerDir, 'site', 'images'), { maxAge: '1d' }));
   // Pages link assets with ?v=<build>, so a stamped request can be cached for a year; an
   // unstamped one is revalidated every time.
